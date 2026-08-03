@@ -1,0 +1,65 @@
+---
+title: "Assignment 7: GA4 Setup and Shopify Integration"
+author: "Phu Loi"
+date: today
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    toc-expand: true
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: flatly
+    code-fold: true
+    code-overflow: wrap
+    code-tools: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+## Introduction
+
+This assignment documents my attempt to connect my Shopify practice store, The 5th C Diamond, to Google Analytics 4. I was not able to create a GA4 property under my CPP Google Workspace account, since university accounts commonly restrict creating new Google services. I created the property under a personal Google account instead, then connected it to the store through Shopify's Google & YouTube app.
+
+## GA4 Property and Web Stream Evidence
+
+I created a GA4 property named "The 5th C" with a web data stream pointed at my store's trial URL.
+
+![GA4 web stream details showing the Measurement ID and stream URL for the 5th C Diamond](images/ga4-web-stream.png)
+
+**Stream URL:** `https://0mb7sy-10.myshopify.com`\
+**Measurement ID:** `G-21WNSWMBQQ`
+
+## Shopify Connection Evidence
+
+I connected the store to Google through Shopify's Google & YouTube sales channel app. The onboarding flow showed three of five setup tasks already completed, including linking my Google account and Merchant Center.
+
+![Google and YouTube app setup screen in Shopify, showing setup progress and a separate Google Analytics section](images/google-youtube-onboarding.png)
+
+The app's Customer Events pixel activity log confirmed the connection was live, showing data access granted and signals detected from the storefront.
+
+![Shopify Customer Events activity log for the Google and YouTube pixel, showing data access granted](images/shopify-pixel-activity-log.png)
+
+I stopped short of completing the last step, fully linking the GA4 property itself inside the app's Analytics section, since that step asks for account level access I was not comfortable granting on a personal Google account tied to a school project. The pixel connection above still demonstrates that Shopify and Google are communicating.
+
+## Analytics Evidence and Data Collection Status
+
+At the time of this screenshot, GA4 showed a warning that data collection was not yet active for the site. Since I stopped short of fully linking the GA4 property in the last step for privacy reasons, no live tag was ever placed on the storefront, so there is no real-time or DebugView data to show.
+
+## Technical Issue Documentation
+
+Two issues came up during this assignment. First, my CPP Google Workspace account would not allow me to create a new GA4 property at all, most likely due to an admin restriction on university accounts, which is the same category of restriction I ran into during the Merchant Center lab. I worked around this by creating the property under a personal Google account instead.
+
+Second, once inside the Google & YouTube app, the final Analytics linking step asks for a deeper account connection than the product feed or pixel steps did. I made the decision to stop there and not complete that link, since I was not comfortable granting that level of access using a personal account for a class assignment. I am documenting the store side pixel evidence and the GA4 property evidence separately instead, since both are real and both stopped at the same privacy boundary rather than a technical failure.
+
+## CPP Farm Store Analytics Reflection
+
+GA4 and Shopify analytics together could tell CPP Farm Store a lot about how local shoppers actually behave once the discovery problem is solved. GA4 could track which channel brought a visitor in, whether that is a Google search for something like fresh strawberries near me, an Instagram story link, or an email click, and which of those channels actually leads to a store visit or a completed gift basket order rather than just a page view. On the Shopify side, the store could watch which products get viewed but not purchased, which is useful for the shippable gift baskets specifically, since a high view count with a low add-to-cart rate would point to a pricing or shipping cost problem worth fixing. Together, this data would let the group move the CPP Grown campaign plan from a set of assumptions about which products and channels matter to something backed by actual visitor behavior.
+
+## Appendix
+
+GitHub Repository: *\[insert GitHub repo URL here\]*
+
+GitHub Pages (Published Report): *\[insert GitHub Pages URL here\]*
