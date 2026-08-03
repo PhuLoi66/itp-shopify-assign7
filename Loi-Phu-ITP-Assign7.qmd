@@ -60,6 +60,6 @@ GA4 and Shopify analytics together could tell CPP Farm Store a lot about how loc
 
 ## Appendix
 
-GitHub Repository: *\[insert GitHub repo URL here\]*
+GitHub Repository: <https://github.com/PhuLoi66/itp-shopify-assign7>
 
-GitHub Pages (Published Report): *\[insert GitHub Pages URL here\]*
+GitHub Pages (Published Report): <https://phuloi66.github.io/itp-shopify-assign7/>
